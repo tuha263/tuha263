@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-19T12:48:18Z",
+  "updated": "2026-11-29T13:11:32Z",
   "stats": {
-    "totalCommits": 35096,
-    "commitsDisplay": "35.0k+",
-    "personalCommits": 33969,
+    "totalCommits": 39116,
+    "commitsDisplay": "39.1k+",
+    "personalCommits": 37989,
     "organizationCommits": 1127,
-    "pullRequests": 15397,
-    "issues": 2073,
+    "pullRequests": 17003,
+    "issues": 2213,
     "publicRepos": 24,
     "totalRepos": 97,
     "followers": 4,
@@ -14,12 +14,12 @@
     "organizationsList": "StrangeLoopGames,NovalandNFT,The1Studio,GameDevelopmentKit,p00ls-games-hosting"
   },
   "badges": {
-    "commits": "[![Total Contributions](https://img.shields.io/badge/Total_Commits-35.0k+-green?style=for-the-badge&logo=git)](https://github.com/tuha263)",
-    "prs": "[![Pull Requests](https://img.shields.io/badge/Pull_Requests-15397+-blue?style=for-the-badge&logo=github)](https://github.com/tuha263)",
+    "commits": "[![Total Contributions](https://img.shields.io/badge/Total_Commits-39.1k+-green?style=for-the-badge&logo=git)](https://github.com/tuha263)",
+    "prs": "[![Pull Requests](https://img.shields.io/badge/Pull_Requests-17003+-blue?style=for-the-badge&logo=github)](https://github.com/tuha263)",
     "repos": "[![Active Repositories](https://img.shields.io/badge/Active_Repos-97+-ff69b4?style=for-the-badge&logo=unity)](https://github.com/tuha263)"
   },
   "terminal": {
-    "contributions": "📊 TOTAL CONTRIBUTIONS: 35.0k commits across 97 repositories",
-    "pullRequests": "🎯 PULL REQUESTS: 15397+ merged contributions"
+    "contributions": "📊 TOTAL CONTRIBUTIONS: 39.1k commits across 97 repositories",
+    "pullRequests": "🎯 PULL REQUESTS: 17003+ merged contributions"
   }
 }
