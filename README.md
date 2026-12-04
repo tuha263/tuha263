@@ -202,8 +202,8 @@ DevOps & CI/CD              █████████████░░░░�
 ## 🎮 Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#111645](https://github.com/godotengine/godot/issues/111645#issuecomment-7278576025) in [godotengine/godot](https://github.com/godotengine/godot)
-2. ❗ Opened issue [#219](https://github.com/NateTheGreatt/bitECS/issues/219) in [NateTheGreatt/bitECS](https://github.com/NateTheGreatt/bitECS)
+1. ❗ Opened issue [#925](https://github.com/kernalix7/winpodx/issues/925) in [kernalix7/winpodx](https://github.com/kernalix7/winpodx)
+2. 🗣 Commented on [#111645](https://github.com/godotengine/godot/issues/111645#issuecomment-7278576025) in [godotengine/godot](https://github.com/godotengine/godot)
 <!--END_SECTION:activity-->
 
 ---
